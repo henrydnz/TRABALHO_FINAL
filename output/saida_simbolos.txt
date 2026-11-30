@@ -1,0 +1,9 @@
+=== Tabela de Simbolos (analise semantica) ===
+==================================================================================================================
+| Nome          | Categoria | Tipo          | Escopo    | Niv | Linha | Init | Usada | Parametros                 |
+==================================================================================================================
+| funcaoBonita  | funcao    | bool          | global    | 0   | 1     | -    | -     | int                        |
+| x             | parametro | int           | funcaoBonita| 1   | 1     | sim  | sim   | -                          |
+| i             | variavel  | int           | funcaoBonita| 1   | 4     | sim  | sim   | -                          |
+| funcaoRuim    | funcao    | void          | global    | 0   | 12    | -    | -     | (nenhum)                   |
+==================================================================================================================

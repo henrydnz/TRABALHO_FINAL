@@ -1,0 +1,57 @@
+=== Arvore Sintatica Anotada (tipo dos nos entre colchetes) ===
+|-- Programa
+  |   |-- Declaracao_Funcao
+  |     |   |-- Cabecalho_Funcao
+  |     |     |   |-- funcaoBonita
+  |     |     |   |-- Parametro
+  |     |     |     |   |-- x
+  |     |   |-- Bloco_Comandos
+  |     |     |   |-- Lista_Comandos
+  |     |     |     |   |-- Lista_Comandos
+  |     |     |     |     |   |-- Lista_Comandos
+  |     |     |     |     |     |   |-- Lista_Comandos
+  |     |     |     |     |     |     |   |-- Fim_Lista
+  |     |     |     |     |     |     |   |-- IF
+  |     |     |     |     |     |     |     |   |-- Condicao (<)  [bool]
+  |     |     |     |     |     |     |     |     |   |-- x  [int]
+  |     |     |     |     |     |     |     |     |   |-- 0  [int, const=0]
+  |     |     |     |     |     |     |     |   |-- Bloco_Comandos
+  |     |     |     |     |     |     |     |     |   |-- RETURN
+  |     |     |     |     |     |     |     |     |     |   |-- False  [bool]
+  |     |     |     |     |     |   |-- Declaracao
+  |     |     |     |     |     |     |   |-- i
+  |     |     |     |     |   |-- FOR
+  |     |     |     |     |     |   |-- Atribuicao
+  |     |     |     |     |     |     |   |-- i
+  |     |     |     |     |     |     |   |-- 0  [int, const=0]
+  |     |     |     |     |     |   |-- Condicao (<)  [bool]
+  |     |     |     |     |     |     |   |-- i  [int]
+  |     |     |     |     |     |     |   |-- x  [int]
+  |     |     |     |     |     |   |-- Atribuicao
+  |     |     |     |     |     |     |   |-- i
+  |     |     |     |     |     |     |   |-- 1  [int, const=1]
+  |     |     |     |     |     |   |-- Bloco_Comandos
+  |     |     |     |     |     |     |   |-- IF
+  |     |     |     |     |     |     |     |   |-- Condicao (==)  [bool]
+  |     |     |     |     |     |     |     |     |   |-- i  [int]
+  |     |     |     |     |     |     |     |     |   |-- Bitwise (bshiftr)  [int]
+  |     |     |     |     |     |     |     |     |     |   |-- 1  [int, const=1]
+  |     |     |     |     |     |     |     |     |     |   |-- 2  [int, const=2]
+  |     |     |     |     |     |     |     |   |-- Bloco_Comandos
+  |     |     |     |     |     |     |     |     |   |-- RETURN
+  |     |     |     |     |     |     |     |     |     |   |-- True  [bool]
+  |     |     |     |   |-- RETURN
+  |     |     |     |     |   |-- False  [bool]
+  |   |-- Declaracao_Funcao
+  |     |   |-- Cabecalho_Funcao
+  |     |     |   |-- funcaoRuim
+  |     |     |   |-- Vazio
+  |     |   |-- Bloco_Comandos
+  |     |     |   |-- Lista_Comandos
+  |     |     |     |   |-- Lista_Comandos
+  |     |     |     |     |   |-- Lista_Comandos
+  |     |     |     |     |     |   |-- Fim_Lista
+  |     |     |     |     |     |   |-- Erro_Sintatico
+  |     |     |     |     |   |-- Erro_Sintatico
+  |     |     |     |   |-- RETURN
+  |     |     |     |     |   |-- 10  [int, const=10]

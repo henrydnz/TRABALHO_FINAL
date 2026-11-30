@@ -1,0 +1,26 @@
+// ei, esssa funcao aqui e bem curta
+
+func bool funcaoSimples(int arg1, int arg2){
+
+    // arg3 recebe endereco de arg1
+    pointer int arg3 = @arg1;
+
+    // arg2 recebe valor de arg3
+    arg2 = $arg3;
+
+    arg1 += arg2;
+    int x = arg1 bshiftl 4;
+
+    bool y = not ( (x < 2) and (arg1 > arg2) );
+
+    return y;
+}
+
+func void funcaoBonita(pointer int num){
+    int x = 52;
+    int y = 49;
+
+    if(funcaoSimples(x, y)) { $num = 3 + x * y; }
+    elif (x < y) { $num = x bxor y; }
+    else { $num = - x + y; }
+}

@@ -1,0 +1,17 @@
+func bool funcaoBonita(int x){
+    if(x < 0) return False;
+
+    int i;
+    for(i = 0; i < x; i += 1)
+        if(i == (1 bshiftr 2))
+            return True;
+
+    return False;
+}
+
+func void funcaoRuim(){
+    int 1a = 8;     // erro lexico: identificador invalido
+    int b = ;       // erro sintatico: atribuicao sem valor
+   return 10;       // erro semantico: retornando em funcao void
+}
+

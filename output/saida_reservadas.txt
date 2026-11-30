@@ -1,0 +1,21 @@
+
+=== Palavras Reservadas ===
+==========================================================
+| Classe         | Lexema              | Linha |
+==========================================================
+| RETURN         | return              | 21    |
+| RETURN         | return              | 9     |
+| RETURN         | return              | 7     |
+| RETURN         | return              | 2     |
+| KW_FUNC        | func                | 12    |
+| KW_FUNC        | func                | 1     |
+| IF             | if                  | 6     |
+| IF             | if                  | 2     |
+| FOR            | for                 | 5     |
+| TYPE           | int                 | 17    |
+| TYPE           | int                 | 14    |
+| TYPE           | int                 | 4     |
+| TYPE           | int                 | 1     |
+| TYPE           | bool                | 1     |
+| TYPE           | void                | 12    |
+==========================================================

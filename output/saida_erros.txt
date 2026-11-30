@@ -1,0 +1,22 @@
+=== Relatorio de Erros e Avisos ===
+--------------------------------------------------
+Tipo Erro    : Lexico
+Localizacao  : Linha 14, Coluna 9
+Token Gerador: '1a'
+Motivo       : Identificador invalido
+--------------------------------------------------
+Tipo Erro    : Sintatico
+Localizacao  : Linha 14, Coluna 12
+Token Gerador: '='
+Motivo       : syntax error, unexpected T_OP_ATTRIBUTION, expecting T_IDENTIFIER
+--------------------------------------------------
+Tipo Erro    : Sintatico
+Localizacao  : Linha 17, Coluna 13
+Token Gerador: ';'
+Motivo       : syntax error, unexpected T_SEMICOLON
+--------------------------------------------------
+Tipo Erro    : Semantico - Retorno invalido
+Localizacao  : Linha 21, Coluna 4
+Token Gerador: 'return'
+Motivo       : funcao 'funcaoRuim' e' void e nao pode retornar valor
+--------------------------------------------------
